@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Map Guide</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>City Map Guide</h1>
+            <p>Click on a marker number to explore the attractions</p>
+        </header>
+        
+        <main>
+            <div class="markers-grid">
+                <button class="marker-btn" data-marker="1">1</button>
+                <button class="marker-btn" data-marker="2">2</button>
+                <button class="marker-btn" data-marker="3">3</button>
+                <button class="marker-btn" data-marker="4">4</button>
+                <button class="marker-btn" data-marker="5">5</button>
+                <button class="marker-btn" data-marker="6">6</button>
+                <button class="marker-btn" data-marker="7">7</button>
+                <button class="marker-btn" data-marker="8">8</button>
+                <button class="marker-btn" data-marker="9">9</button>
+                <button class="marker-btn" data-marker="10">10</button>
+                <button class="marker-btn" data-marker="11">11</button>
+                <button class="marker-btn" data-marker="12">12</button>
+            </div>
+            
+            <div class="content-display" id="contentDisplay">
+                <div class="welcome-message">
+                    <h2>Welcome to the City Map Guide!</h2>
+                    <p>Click on any marker number above to discover the attractions at that location.</p>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <div class="language-switcher">
+                <select id="languageSelect" class="language-dropdown">
+                    <option value="en">🇺🇸 English</option>
+                    <option value="de">🇩🇪 Deutsch</option>
+                    <option value="it">🇮🇹 Italiano</option>
+                    <option value="fr">🇫🇷 Français</option>
+                    <option value="pt">🇵🇹 Português</option>
+                    <option value="zh">🇨🇳 中文</option>
+                </select>
+            </div>
+            <p id="footerText">Scan the QR code on your map to return here anytime</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
