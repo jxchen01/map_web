@@ -357,7 +357,7 @@ const markerContent = {
     1: {
         title: "Theater",
         description: "Entertaining performances and shows",
-        images: "images/marker1.jpg",
+        images: ["images/marker1.jpg"],
         audio: null,
         video: null,
         textFile: null,
@@ -366,7 +366,7 @@ const markerContent = {
     2: {
         title: "Bermuda triangle",
         description: "An entertainment center",
-        images: "images/marker2.jpg",
+        images: ["images/marker2.jpg"],
         audio: null,
         video: null,
         textFile: null,
@@ -391,7 +391,7 @@ const markerContent = {
     5: {
         title: "Music School",
         description: "Want to try a new instrument? Here is the right place!",
-        images: "images/marker5.jpg",
+        images: ["images/marker5.jpg"],
         audio: null,
         video: null,
         externalLink: "https://musikschule-bochum.de/"
@@ -399,7 +399,7 @@ const markerContent = {
     6: {
         title: "Art Museum",
         description: "For art lovers",
-        images: "images/marker6.jpg",
+        images: ["images/marker6.jpg"],
         audio: null,
         video: null,
         externalLink: "https://www.kunstmuseumbochum.de/"
@@ -407,7 +407,7 @@ const markerContent = {
     7: {
         title: "Mining Museum",
         description: "Explore the past of North Rhine Westfalia (NRW)!",
-        images: "images/marker7.jpg",
+        images: ["images/marker7.jpg"],
         audio: null,
         video: null,
         externalLink: "https://www.bergbaumuseum.de/"
@@ -415,7 +415,7 @@ const markerContent = {
     8: {
         title: "Zoo",
         description: "Have fun with animals!",
-        images: "images/marker8.jpg",
+        images: ["images/marker8.jpg"],
         audio: null,
         video: null,
         externalLink: "https://www.tierpark-bochum.de/"
@@ -431,7 +431,7 @@ const markerContent = {
     10: {
         title: "Planetarium",
         description: "Go and watch the stars also during the day",
-        images: "images/marker10.jpg",
+        images: ["images/marker10.jpg"],
         audio: null,
         video: null,
         externalLink: "https://planetarium-bochum.de/de_DE/home"
@@ -439,7 +439,7 @@ const markerContent = {
     11: {
         title: "I am Love",
         description: "Delicious homemade ice cream and more!",
-        images: "images/marker11.jpg",
+        images: ["images/marker11.jpg"],
         audio: null,
         video: null,
         externalLink: null
