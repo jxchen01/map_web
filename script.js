@@ -12,51 +12,51 @@ const translations = {
         
         // Marker content
         marker1: {
-            title: "Historic Downtown Square",
-            description: "The heart of our city, featuring beautiful architecture and a vibrant atmosphere."
+            title: "Theater",
+            description: "Entertaining performances and shows"
         },
         marker2: {
-            title: "Riverside Park",
-            description: "A peaceful green space perfect for picnics and relaxation by the river."
+            title: "Bermuda triangle",
+            description: "A entertainment center ."
         },
         marker3: {
-            title: "Art Museum",
+            title: "music forum",
             description: "Contemporary and classical art exhibitions in a stunning modern building."
         },
         marker4: {
-            title: "Local Market",
+            title: "Sausage house",
             description: "Fresh produce, artisanal crafts, and local delicacies every weekend."
         },
         marker5: {
-            title: "Historic Church",
+            title: "Music school",
             description: "A beautiful 19th-century church with stunning stained glass windows."
         },
         marker6: {
-            title: "Science Center",
+            title: "Art museum",
             description: "Interactive exhibits and planetarium shows for all ages."
         },
         marker7: {
-            title: "Botanical Gardens",
+            title: "Mining museum",
             description: "Lush gardens with rare plants and peaceful walking paths."
         },
         marker8: {
-            title: "Music Hall",
+            title: "Zoo",
             description: "Historic venue hosting concerts, plays, and cultural events."
         },
         marker9: {
-            title: "Local Brewery",
+            title: "City park",
             description: "Craft beer tasting with tours of the brewing process."
         },
         marker10: {
-            title: "Hiking Trail",
+            title: "Planetarium",
             description: "Scenic mountain trails with breathtaking city views."
         },
         marker11: {
-            title: "Children's Museum",
+            title: "I am Love",
             description: "Hands-on learning experiences designed for young minds."
         },
         marker12: {
-            title: "Sunset Point",
+            title: "Town hall",
             description: "The perfect spot to watch the sunset over the city skyline."
         }
     },
@@ -70,51 +70,51 @@ const translations = {
         learnMore: "Mehr erfahren",
         
         marker1: {
-            title: "Historischer Marktplatz",
-            description: "Das Herz unserer Stadt mit schöner Architektur und einer lebendigen Atmosphäre."
+            title: "Schauspielhaus",
+            description: "Spannende Darbietung und Show"
         },
         marker2: {
-            title: "Flusspark",
-            description: "Ein friedlicher grüner Raum, perfekt für Picknicks und Entspannung am Fluss."
+            title: "Bermudadreieck",
+            description: "Ein Unterhaltungszentrum."
         },
         marker3: {
-            title: "Kunstmuseum",
+            title: "Musikforum",
             description: "Zeitgenössische und klassische Kunstausstellungen in einem beeindruckenden modernen Gebäude."
         },
         marker4: {
-            title: "Lokaler Markt",
+            title: "Bratwursthaus",
             description: "Frisches Obst, handgefertigte Waren und lokale Delikatessen jedes Wochenende."
         },
         marker5: {
-            title: "Historische Kirche",
+            title: "Musikschule",
             description: "Eine wunderschöne Kirche aus dem 19. Jahrhundert mit beeindruckenden Buntglasfenstern."
         },
         marker6: {
-            title: "Wissenschaftszentrum",
+            title: "Kunstmuseum",
             description: "Interaktive Ausstellungen und Planetarium-Shows für alle Altersgruppen."
         },
         marker7: {
-            title: "Botanischer Garten",
+            title: "Bergbaumuseum",
             description: "Üppige Gärten mit seltenen Pflanzen und friedlichen Wanderwegen."
         },
         marker8: {
-            title: "Konzerthaus",
+            title: "Tierpark",
             description: "Historische Veranstaltungsstätte für Konzerte, Theater und kulturelle Veranstaltungen."
         },
         marker9: {
-            title: "Lokale Brauerei",
+            title: "Stadtpark",
             description: "Craft-Bier-Verkostung mit Führungen durch den Brauprozess."
         },
         marker10: {
-            title: "Wanderweg",
+            title: "Planetarium",
             description: "Malerische Bergpfade mit atemberaubendem Blick auf die Stadt."
         },
         marker11: {
-            title: "Kindermuseum",
+            title: "I am Love",
             description: "Hands-on-Lernerfahrungen, die für junge Köpfe konzipiert sind."
         },
         marker12: {
-            title: "Sonnenuntergangspunkt",
+            title: "Rathaus",
             description: "Der perfekte Ort, um den Sonnenuntergang über der Stadtsilhouette zu beobachten."
         }
     },
@@ -128,51 +128,51 @@ const translations = {
         learnMore: "Scopri di più",
         
         marker1: {
-            title: "Piazza del Centro Storico",
-            description: "Il cuore della nostra città, con una bellissima architettura e un'atmosfera vibrante."
+            title: "Teatro",
+            description: "spettacolo emozionante e performance entusiasmante"
         },
         marker2: {
-            title: "Parco Fluviale",
-            description: "Uno spazio verde tranquillo perfetto per picnic e relax lungo il fiume."
+            title: "Triangolo delle Bermuda",
+            description: "Un centro di intrattenimento."
         },
         marker3: {
-            title: "Museo d'Arte",
+            title: "Forum musicale",
             description: "Mostre d'arte contemporanea e classica in un edificio moderno mozzafiato."
         },
         marker4: {
-            title: "Mercato Locale",
+            title: "Casa delle Bratwurst",
             description: "Prodotti freschi, artigianato e prelibatezze locali ogni fine settimana."
         },
         marker5: {
-            title: "Chiesa Storica",
+            title: "Scuola di musica",
             description: "Una bellissima chiesa del XIX secolo con vetrate colorate mozzafiato."
         },
         marker6: {
-            title: "Centro Scientifico",
+            title: "Museo d'arte",
             description: "Mostre interattive e spettacoli al planetario per tutte le età."
         },
         marker7: {
-            title: "Giardini Botanici",
+            title: "Museo minerario",
             description: "Giardini lussureggianti con piante rare e sentieri tranquilli."
         },
         marker8: {
-            title: "Sala da Concerto",
+            title: "Zoo",
             description: "Sede storica per concerti, spettacoli teatrali ed eventi culturali."
         },
         marker9: {
-            title: "Birreria Locale",
+            title: "Parco cittadino",
             description: "Degustazione di birra artigianale con tour del processo di produzione."
         },
         marker10: {
-            title: "Sentiero Escursionistico",
+            title: "Planetario",
             description: "Sentieri di montagna panoramici con vista mozzafiato sulla città."
         },
         marker11: {
-            title: "Museo dei Bambini",
+            title: "I am Love",
             description: "Esperienze di apprendimento pratico progettate per le giovani menti."
         },
         marker12: {
-            title: "Punto del Tramonto",
+            title: "Municipio",
             description: "Il posto perfetto per guardare il tramonto sul profilo della città."
         }
     },
@@ -186,51 +186,51 @@ const translations = {
         learnMore: "En savoir plus",
         
         marker1: {
-            title: "Place du Centre Historique",
-            description: "Le cœur de notre ville, avec une belle architecture et une atmosphère vibrante."
+            title: "théâtre",
+            description: "spectacles et performances passionnants"
         },
         marker2: {
-            title: "Parc Fluvial",
-            description: "Un espace vert paisible parfait pour les pique-niques et la détente au bord de la rivière."
+            title: "Triangle des Bermudes",
+            description: "Un centre de divertissement."
         },
         marker3: {
-            title: "Musée d'Art",
+            title: "Forum de musique",
             description: "Expositions d'art contemporain et classique dans un bâtiment moderne époustouflant."
         },
         marker4: {
-            title: "Marché Local",
+            title: "Maison de saucisses",
             description: "Produits frais, artisanat et délicatesses locales tous les week-ends."
         },
         marker5: {
-            title: "Église Historique",
+            title: "école de musique",
             description: "Une belle église du XIXe siècle avec des vitraux époustouflants."
         },
         marker6: {
-            title: "Centre des Sciences",
+            title: "Musée d'art",
             description: "Expositions interactives et spectacles de planétarium pour tous âges."
         },
         marker7: {
-            title: "Jardins Botaniques",
+            title: "Musée minier",
             description: "Jardins luxuriants avec des plantes rares et des sentiers paisibles."
         },
         marker8: {
-            title: "Salle de Concert",
+            title: "Zoo",
             description: "Lieu historique pour les concerts, pièces de théâtre et événements culturels."
         },
         marker9: {
-            title: "Brasserie Locale",
+            title: "Parc de la ville",
             description: "Dégustation de bière artisanale avec visites du processus de brassage."
         },
         marker10: {
-            title: "Sentier de Randonnée",
+            title: "Planétarium",
             description: "Sentiers de montagne panoramiques avec vue imprenable sur la ville."
         },
         marker11: {
-            title: "Musée des Enfants",
+            title: "I am Love",
             description: "Expériences d'apprentissage pratiques conçues pour les jeunes esprits."
         },
         marker12: {
-            title: "Point de Coucher de Soleil",
+            title: "La mairie",
             description: "L'endroit parfait pour regarder le coucher du soleil sur la ligne d'horizon de la ville."
         }
     },
@@ -244,51 +244,51 @@ const translations = {
         learnMore: "Saiba mais",
         
         marker1: {
-            title: "Praça do Centro Histórico",
-            description: "O coração da nossa cidade, com bela arquitetura e uma atmosfera vibrante."
+            title: "Teatro",
+            description: "espetáculos e apresentações emocionantes"
         },
         marker2: {
-            title: "Parque Fluvial",
-            description: "Um espaço verde tranquilo perfeito para piqueniques e relaxamento junto ao rio."
+            title: "Triângulo das Bermudas",
+            description: "Um centro de entretenimento."
         },
         marker3: {
-            title: "Museu de Arte",
+            title: "Fórum de música",
             description: "Exposições de arte contemporânea e clássica em um edifício moderno deslumbrante."
         },
         marker4: {
-            title: "Mercado Local",
+            title: "Casa de Bratwurst",
             description: "Produtos frescos, artesanato e iguarias locais todos os fins de semana."
         },
         marker5: {
-            title: "Igreja Histórica",
+            title: "Escola de música",
             description: "Uma bela igreja do século XIX com vitrais deslumbrantes."
         },
         marker6: {
-            title: "Centro de Ciências",
+            title: "Museu de arte",
             description: "Exposições interativas e shows do planetário para todas as idades."
         },
         marker7: {
-            title: "Jardins Botânicos",
+            title: "Museu mineiro",
             description: "Jardins exuberantes com plantas raras e trilhas pacíficas."
         },
         marker8: {
-            title: "Sala de Concertos",
+            title: "jardim zoológico",
             description: "Local histórico para concertos, peças de teatro e eventos culturais."
         },
         marker9: {
-            title: "Cervejaria Local",
+            title: "parque da cidade",
             description: "Degustação de cerveja artesanal com tours do processo de fabricação."
         },
         marker10: {
-            title: "Trilha de Caminhada",
+            title: "Planetário",
             description: "Trilhas de montanha panorâmicas com vista deslumbrante da cidade."
         },
         marker11: {
-            title: "Museu das Crianças",
+            title: "I am Love",
             description: "Experiências de aprendizado prático projetadas para mentes jovens."
         },
         marker12: {
-            title: "Ponto do Pôr do Sol",
+            title: "Prefeitura",
             description: "O lugar perfeito para assistir ao pôr do sol sobre o horizonte da cidade."
         }
     },
@@ -302,51 +302,51 @@ const translations = {
         learnMore: "了解更多",
         
         marker1: {
-            title: "历史市中心广场",
-            description: "我们城市的心脏，拥有美丽的建筑和充满活力的氛围。"
+            title: "剧院",
+            description: "精彩的表演和演出"
         },
         marker2: {
-            title: "河滨公园",
-            description: "一个宁静的绿色空间，非常适合野餐和河边放松。"
+            title: "百幕大三角",
+            description: "娱乐中心。"
         },
         marker3: {
-            title: "艺术博物馆",
+            title: "音乐剧场",
             description: "在令人惊叹的现代建筑中展示当代和古典艺术展览。"
         },
         marker4: {
-            title: "当地市场",
+            title: "香肠屋",
             description: "每个周末都有新鲜农产品、手工工艺品和当地美食。"
         },
         marker5: {
-            title: "历史教堂",
+            title: "音乐学校",
             description: "一座美丽的19世纪教堂，拥有令人惊叹的彩色玻璃窗。"
         },
         marker6: {
-            title: "科学中心",
+            title: "艺术博物馆",
             description: "适合所有年龄段的互动展览和天文馆表演。"
         },
         marker7: {
-            title: "植物园",
+            title: "矿业博物馆",
             description: "郁郁葱葱的花园，拥有稀有植物和宁静的步行小径。"
         },
         marker8: {
-            title: "音乐厅",
+            title: "动物园",
             description: "举办音乐会、戏剧和文化活动的历史场所。"
         },
         marker9: {
-            title: "当地啤酒厂",
+            title: "市立公园",
             description: "精酿啤酒品尝，提供酿造过程参观。"
         },
         marker10: {
-            title: "徒步小径",
+            title: "天文馆",
             description: "风景优美的山间小径，可俯瞰城市美景。"
         },
         marker11: {
-            title: "儿童博物馆",
+            title: "I am Love",
             description: "专为年轻思维设计的实践学习体验。"
         },
         marker12: {
-            title: "日落观景点",
+            title: "市政厅",
             description: "观赏城市天际线日落的完美地点。"
         }
     }
