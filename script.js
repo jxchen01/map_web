@@ -16,48 +16,48 @@ const translations = {
             description: "Entertaining performances and shows"
         },
         marker2: {
-            title: "Bermuda triangle",
-            description: "A entertainment center ."
+            title: "Bermuda Triangle",
+            description: "An entertainment center"
         },
         marker3: {
-            title: "music forum",
-            description: "Contemporary and classical art exhibitions in a stunning modern building."
+            title: "Music Forum",
+            description: "Orchestra performances and music shows"
         },
         marker4: {
-            title: "Sausage house",
-            description: "Fresh produce, artisanal crafts, and local delicacies every weekend."
+            title: "Sausage House",
+            description: "The traditional Bochum fried sausage. You must try it!"
         },
         marker5: {
-            title: "Music school",
-            description: "A beautiful 19th-century church with stunning stained glass windows."
+            title: "Music School",
+            description: "Want to try a new instrument? Here is the right place!"
         },
         marker6: {
-            title: "Art museum",
-            description: "Interactive exhibits and planetarium shows for all ages."
+            title: "Art Museum",
+            description: "For art lovers"
         },
         marker7: {
-            title: "Mining museum",
-            description: "Lush gardens with rare plants and peaceful walking paths."
+            title: "Mining Museum",
+            description: "Explore the past of North Rhine Westfalia (NRW)!"
         },
         marker8: {
             title: "Zoo",
-            description: "Historic venue hosting concerts, plays, and cultural events."
+            description: "Have fun with animals!"
         },
         marker9: {
-            title: "City park",
-            description: "Craft beer tasting with tours of the brewing process."
+            title: "City Park",
+            description: "Stretch your legs and have fun"
         },
         marker10: {
             title: "Planetarium",
-            description: "Scenic mountain trails with breathtaking city views."
+            description: "Go and watch the stars also during the day"
         },
         marker11: {
             title: "I am Love",
-            description: "Hands-on learning experiences designed for young minds."
+            description: "Delicious homemade ice cream and more!"
         },
         marker12: {
-            title: "Town hall",
-            description: "The perfect spot to watch the sunset over the city skyline."
+            title: "Town Hall",
+            description: "The serious side of Bochum"
         }
     },
     de: {
@@ -79,43 +79,43 @@ const translations = {
         },
         marker3: {
             title: "Musikforum",
-            description: "Zeitgenössische und klassische Kunstausstellungen in einem beeindruckenden modernen Gebäude."
+            description: "Orchesteraufführungen und Musikshows"
         },
         marker4: {
             title: "Bratwursthaus",
-            description: "Frisches Obst, handgefertigte Waren und lokale Delikatessen jedes Wochenende."
+            description: "Die traditionelle Bochumer Bratwurst. Die müssen Sie probieren!"
         },
         marker5: {
             title: "Musikschule",
-            description: "Eine wunderschöne Kirche aus dem 19. Jahrhundert mit beeindruckenden Buntglasfenstern."
+            description: "Möchten Sie ein neues Instrument ausprobieren? Hier sind Sie genau richtig!"
         },
         marker6: {
             title: "Kunstmuseum",
-            description: "Interaktive Ausstellungen und Planetarium-Shows für alle Altersgruppen."
+            description: "Für Kunstliebhaber"
         },
         marker7: {
             title: "Bergbaumuseum",
-            description: "Üppige Gärten mit seltenen Pflanzen und friedlichen Wanderwegen."
+            description: "Entdecken Sie die Vergangenheit von Nordrhein-Westfalen (NRW)!"
         },
         marker8: {
             title: "Tierpark",
-            description: "Historische Veranstaltungsstätte für Konzerte, Theater und kulturelle Veranstaltungen."
+            description: "Viel Spaß mit Tieren!"
         },
         marker9: {
             title: "Stadtpark",
-            description: "Craft-Bier-Verkostung mit Führungen durch den Brauprozess."
+            description: "Strecken Sie Ihre Beine und haben Sie Spaß"
         },
         marker10: {
             title: "Planetarium",
-            description: "Malerische Bergpfade mit atemberaubendem Blick auf die Stadt."
+            description: "Gehen Sie auch tagsüber die Sterne beobachten."
         },
         marker11: {
             title: "I am Love",
-            description: "Hands-on-Lernerfahrungen, die für junge Köpfe konzipiert sind."
+            description: "Leckeres hausgemachtes Eis und vieles mehr!"
         },
         marker12: {
             title: "Rathaus",
-            description: "Der perfekte Ort, um den Sonnenuntergang über der Stadtsilhouette zu beobachten."
+            description: "Die ernste Seite von Bochum"
         }
     },
     it: {
@@ -137,43 +137,43 @@ const translations = {
         },
         marker3: {
             title: "Forum musicale",
-            description: "Mostre d'arte contemporanea e classica in un edificio moderno mozzafiato."
+            description: "Concerti orchestrali e spettacoli musicali"
         },
         marker4: {
             title: "Casa delle Bratwurst",
-            description: "Prodotti freschi, artigianato e prelibatezze locali ogni fine settimana."
+            description: "La tradizionale salsiccia fritta di Bochum. Da provare assolutamente!"
         },
         marker5: {
             title: "Scuola di musica",
-            description: "Una bellissima chiesa del XIX secolo con vetrate colorate mozzafiato."
+            description: "Vuoi provare un nuovo strumento? Questo è il posto giusto!"
         },
         marker6: {
             title: "Museo d'arte",
-            description: "Mostre interattive e spettacoli al planetario per tutte le età."
+            description: "Per gli amanti dell'arte"
         },
         marker7: {
             title: "Museo minerario",
-            description: "Giardini lussureggianti con piante rare e sentieri tranquilli."
+            description: "Esplora il passato della Renania Settentrionale-Vestfalia (NRW)!"
         },
         marker8: {
             title: "Zoo",
-            description: "Sede storica per concerti, spettacoli teatrali ed eventi culturali."
+            description: "Divertiti con gli animali!"
         },
         marker9: {
             title: "Parco cittadino",
-            description: "Degustazione di birra artigianale con tour del processo di produzione."
+            description: "Sgranchitevi le gambe e divertitevi"
         },
         marker10: {
             title: "Planetario",
-            description: "Sentieri di montagna panoramici con vista mozzafiato sulla città."
+            description: "Vai a guardare le stelle anche durante il giorno"
         },
         marker11: {
             title: "I am Love",
-            description: "Esperienze di apprendimento pratico progettate per le giovani menti."
+            description: "Delizioso gelato artigianale e molto altro ancora!"
         },
         marker12: {
             title: "Municipio",
-            description: "Il posto perfetto per guardare il tramonto sul profilo della città."
+            description: "Il lato serio di Bochum"
         }
     },
     fr: {
@@ -195,43 +195,43 @@ const translations = {
         },
         marker3: {
             title: "Forum de musique",
-            description: "Expositions d'art contemporain et classique dans un bâtiment moderne époustouflant."
+            description: "Concerts d'orchestre et spectacles musicaux"
         },
         marker4: {
             title: "Maison de saucisses",
-            description: "Produits frais, artisanat et délicatesses locales tous les week-ends."
+            description: "La saucisse frite traditionnelle de Bochum. Vous devez absolument la goûter !"
         },
         marker5: {
             title: "école de musique",
-            description: "Une belle église du XIXe siècle avec des vitraux époustouflants."
+            description: "Vous souhaitez essayer un nouvel instrument ? Vous êtes au bon endroit !"
         },
         marker6: {
             title: "Musée d'art",
-            description: "Expositions interactives et spectacles de planétarium pour tous âges."
+            description: "Pour les amateurs d'art"
         },
         marker7: {
             title: "Musée minier",
-            description: "Jardins luxuriants avec des plantes rares et des sentiers paisibles."
+            description: "Découvrez le passé de la Rhénanie-du-Nord-Westphalie (NRW) !"
         },
         marker8: {
             title: "Zoo",
-            description: "Lieu historique pour les concerts, pièces de théâtre et événements culturels."
+            description: "Amusez-vous avec les animaux !"
         },
         marker9: {
             title: "Parc de la ville",
-            description: "Dégustation de bière artisanale avec visites du processus de brassage."
+            description: "Étirez vos jambes et amusez-vous bien"
         },
         marker10: {
             title: "Planétarium",
-            description: "Sentiers de montagne panoramiques avec vue imprenable sur la ville."
+            description: "Allez observer les étoiles même pendant la journée."
         },
         marker11: {
             title: "I am Love",
-            description: "Expériences d'apprentissage pratiques conçues pour les jeunes esprits."
+            description: "De délicieuses glaces artisanales et bien plus encore !"
         },
         marker12: {
             title: "La mairie",
-            description: "L'endroit parfait pour regarder le coucher du soleil sur la ligne d'horizon de la ville."
+            description: "Le côté sérieux de Bochum"
         }
     },
     pt: {
@@ -253,43 +253,43 @@ const translations = {
         },
         marker3: {
             title: "Fórum de música",
-            description: "Exposições de arte contemporânea e clássica em um edifício moderno deslumbrante."
+            description: "Apresentações de orquestra e espetáculos musicais"
         },
         marker4: {
             title: "Casa de Bratwurst",
-            description: "Produtos frescos, artesanato e iguarias locais todos os fins de semana."
+            description: "A tradicional salsicha frita de Bochum. Não deixe de experimentar!"
         },
         marker5: {
             title: "Escola de música",
-            description: "Uma bela igreja do século XIX com vitrais deslumbrantes."
+            description: "Quer experimentar um novo instrumento? Este é o lugar certo!"
         },
         marker6: {
             title: "Museu de arte",
-            description: "Exposições interativas e shows do planetário para todas as idades."
+            description: "Para os amantes da arte"
         },
         marker7: {
             title: "Museu mineiro",
-            description: "Jardins exuberantes com plantas raras e trilhas pacíficas."
+            description: "Explore o passado da Renânia do Norte-Vestfália (NRW)!"
         },
         marker8: {
             title: "jardim zoológico",
-            description: "Local histórico para concertos, peças de teatro e eventos culturais."
+            description: "Divirta-se com os animais!"
         },
         marker9: {
             title: "parque da cidade",
-            description: "Degustação de cerveja artesanal com tours do processo de fabricação."
+            description: "Estique as pernas e divirta-se"
         },
         marker10: {
             title: "Planetário",
-            description: "Trilhas de montanha panorâmicas com vista deslumbrante da cidade."
+            description: "Vá observar as estrelas também durante o dia"
         },
         marker11: {
             title: "I am Love",
-            description: "Experiências de aprendizado prático projetadas para mentes jovens."
+            description: "Deliciosos gelados caseiros e muito mais!"
         },
         marker12: {
             title: "Prefeitura",
-            description: "O lugar perfeito para assistir ao pôr do sol sobre o horizonte da cidade."
+            description: "O lado sério de Bochum"
         }
     },
     zh: {
@@ -311,43 +311,43 @@ const translations = {
         },
         marker3: {
             title: "音乐剧场",
-            description: "在令人惊叹的现代建筑中展示当代和古典艺术展览。"
+            description: "管弦乐团演出与音乐会"
         },
         marker4: {
             title: "香肠屋",
-            description: "每个周末都有新鲜农产品、手工工艺品和当地美食。"
+            description: "传统的波鸿炸香肠。你一定要试试！"
         },
         marker5: {
             title: "音乐学校",
-            description: "一座美丽的19世纪教堂，拥有令人惊叹的彩色玻璃窗。"
+            description: "想尝试一种新的乐器吗？这里就是你的理想之选！"
         },
         marker6: {
             title: "艺术博物馆",
-            description: "适合所有年龄段的互动展览和天文馆表演。"
+            description: "为艺术爱好者而准备"
         },
         marker7: {
             title: "矿业博物馆",
-            description: "郁郁葱葱的花园，拥有稀有植物和宁静的步行小径。"
+            description: "探索北莱茵-威斯特法伦州（NRW）的历史！"
         },
         marker8: {
             title: "动物园",
-            description: "举办音乐会、戏剧和文化活动的历史场所。"
+            description: "与动物一起狂欢！"
         },
         marker9: {
             title: "市立公园",
-            description: "精酿啤酒品尝，提供酿造过程参观。"
+            description: "散步，尽情享受乐趣！"
         },
         marker10: {
             title: "天文馆",
-            description: "风景优美的山间小径，可俯瞰城市美景。"
+            description: "白天也可以看星星"
         },
         marker11: {
             title: "I am Love",
-            description: "专为年轻思维设计的实践学习体验。"
+            description: "美味的自制冰淇淋，还有更多！"
         },
         marker12: {
             title: "市政厅",
-            description: "观赏城市天际线日落的完美地点。"
+            description: "波鸿的严肃一面"
         }
     }
 };
@@ -355,102 +355,102 @@ const translations = {
 // Content data for each marker (media files remain the same)
 const markerContent = {
     1: {
-        title: "Historic Downtown Square",
-        description: "The heart of our city, featuring beautiful architecture and a vibrant atmosphere.",
-        images: ["images/marker1-1.png", "images/marker1-2.png"],
+        title: "Theater",
+        description: "Entertaining performances and shows",
+        images: "images/marker1.jpg",
         audio: null,
         video: null,
-        textFile: "texts/marker1-history.txt",
-        externalLink: "https://www.bochum.de/Startseite"
+        textFile: null,
+        externalLink: "https://www.schauspielhausbochum.de/en/"
     },
     2: {
-        title: "Riverside Park",
-        description: "A peaceful green space perfect for picnics and relaxation by the river.",
-        images: null,
-        audio: "audios/marker2.mp3",
+        title: "Bermuda triangle",
+        description: "An entertainment center",
+        images: "images/marker2.jpg",
+        audio: null,
         video: null,
-        textFile: "texts/marker2-park-info.txt",
-        externalLink: null
+        textFile: null,
+        externalLink: "https://www.bermuda3eck.de/"
     },
     3: {
-        title: "Art Museum",
-        description: "Contemporary and classical art exhibitions in a stunning modern building.",
+        title: "Music Forum",
+        description: "Orchestra performances and music shows",
         images: null,
         audio: null,
-        video: "videos/marker3.mp4",
-        externalLink: "https://example.com/art-museum"
+        video: null,
+        externalLink: "https://www.bochumer-symphoniker.de/"
     },
     4: {
-        title: "Local Market",
-        description: "Fresh produce, artisanal crafts, and local delicacies every weekend.",
-        images: null,
+        title: "Sausage house",
+        description: "The traditional Bochum fried sausage. You must try it!",
+        images: ["images/marker4_1.jpg", "images/marker4_2.jpg"],
         audio: null,
         video: null,
-        externalLink: "https://www.bochum.de/Ordnungs--und-Veterinaeramt/Dienstleistungen-und-Infos/Wochenmaerkte"
+        externalLink: "https://www.bratwursthaus.com/"
     },
     5: {
-        title: "Historic Church",
-        description: "A beautiful 19th-century church with stunning stained glass windows.",
-        images: null,
+        title: "Music School",
+        description: "Want to try a new instrument? Here is the right place!",
+        images: "images/marker5.jpg",
         audio: null,
         video: null,
-        externalLink: null
+        externalLink: "https://musikschule-bochum.de/"
     },
     6: {
-        title: "Science Center",
-        description: "Interactive exhibits and planetarium shows for all ages.",
-        images: null,
+        title: "Art Museum",
+        description: "For art lovers",
+        images: "images/marker6.jpg",
         audio: null,
         video: null,
-        externalLink: null
+        externalLink: "https://www.kunstmuseumbochum.de/"
     },
     7: {
-        title: "Botanical Gardens",
-        description: "Lush gardens with rare plants and peaceful walking paths.",
-        images: null,
+        title: "Mining Museum",
+        description: "Explore the past of North Rhine Westfalia (NRW)!",
+        images: "images/marker7.jpg",
         audio: null,
         video: null,
-        externalLink: null
+        externalLink: "https://www.bergbaumuseum.de/"
     },
     8: {
-        title: "Music Hall",
-        description: "Historic venue hosting concerts, plays, and cultural events.",
-        images: null,
+        title: "Zoo",
+        description: "Have fun with animals!",
+        images: "images/marker8.jpg",
         audio: null,
         video: null,
-        externalLink: null
+        externalLink: "https://www.tierpark-bochum.de/"
     },
     9: {
-        title: "Local Brewery",
-        description: "Craft beer tasting with tours of the brewing process.",
-        images: null,
+        title: "City Park",
+        description: "Stretch your legs and have fun",
+        images: ["images/marker9_1.jpg", "images/marker9_2.jpg"],
         audio: null,
         video: null,
-        externalLink: null
+        externalLink: "https://www.bochum-tourismus.de/bochum-entdecken/parks-und-gaerten/stadtpark-mit-bismarckturm.html#c38678"
     },
     10: {
-        title: "Hiking Trail",
-        description: "Scenic mountain trails with breathtaking city views.",
-        images: null,
+        title: "Planetarium",
+        description: "Go and watch the stars also during the day",
+        images: "images/marker10.jpg",
         audio: null,
         video: null,
-        externalLink: null
+        externalLink: "https://planetarium-bochum.de/de_DE/home"
     },
     11: {
-        title: "Children's Museum",
-        description: "Hands-on learning experiences designed for young minds.",
-        images: null,
+        title: "I am Love",
+        description: "Delicious homemade ice cream and more!",
+        images: "images/marker11.jpg",
         audio: null,
         video: null,
         externalLink: null
     },
     12: {
-        title: "Sunset Point",
-        description: "The perfect spot to watch the sunset over the city skyline.",
+        title: "Town Hall",
+        description: "The serious side of Bochum",
         images: null,
         audio: null,
         video: null,
-        externalLink: null
+        externalLink: "https://www.bochum.de/"
     }
 };
 
