@@ -376,7 +376,7 @@ const markerContent = {
         title: "Music Forum",
         description: "Orchestra performances and music shows",
         images: null,
-        audio: null,
+        audio: "audios/marker3.mp3",
         video: null,
         externalLink: "https://www.bochumer-symphoniker.de/"
     },
